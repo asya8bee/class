@@ -1,0 +1,12 @@
+.messageCard {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  background: #ab79d3;
+  gap: 10px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
